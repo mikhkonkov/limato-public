@@ -34,7 +34,7 @@ English, Chinese, Hindi, Spanish, Arabic, French, Bengali, Portuguese, Russian, 
 
 ## Keyboard shortcut
 
-Select text anywhere, press **`Alt+Shift+L`**, get the rewrite back in place.
+Select text anywhere, press **`Alt+Shift+L`** (Windows/Linux) or **`⌥+Shift+L`** (Mac), get the rewrite back in place.
 
 ## Pricing
 
