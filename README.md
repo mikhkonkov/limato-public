@@ -10,14 +10,13 @@ Limato is a Chrome extension that rewrites, translates, and adjusts the tone of 
 
 ## Demo
 
-<p>
-  <img src="assets/rewrite-native.png" alt="Limato native rewrite in Gmail" width="32%">
-  <img src="assets/translation.png" alt="Limato translation mode" width="32%">
-  <img src="assets/tones.png" alt="Limato tone picker" width="32%">
-</p>
+**Native rewrite** — "Your writing, polished to native."
 
-- [Native rewrite demo](https://limato.app/demo-rewriting-native.mp4) — "Your writing, polished to native."
-- [Translation mode demo](https://limato.app/demo-translation-mode.mp4) — "Write in your language — land like a native in theirs."
+![Limato native rewrite demo](assets/demo-rewriting-mode.gif)
+
+**Translation mode** — "Write in your language — land like a native in theirs."
+
+![Limato translation mode demo](assets/demo-translation-mode.gif)
 
 ## Features
 
