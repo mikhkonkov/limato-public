@@ -54,7 +54,7 @@ Select text anywhere, press **`Alt+Shift+L`** (Windows/Linux) or **`⌥+Shift+L`
 ## FAQ
 
 **How is Limato different from Grammarly?**
-Grammarly polishes grammar and style but leaves non-native phrasing intact. Limato's Native tone is an aggressive rewrite — 30 to 50 percent shorter, removes non-native filler patterns, and reads like a fluent native wrote it. Limato also includes inline translation. Pricing starts at $5.99/month versus Grammarly's $12+.
+Grammarly polishes grammar and style but leaves non-native phrasing intact. Limato's Native tone is an aggressive rewrite — a measured median 37 percent shorter across 40 non-native email drafts ([data](data/esl-email-2026-08/)) — it removes non-native filler patterns, and reads like a fluent native wrote it. Limato also includes inline translation. Pricing starts at $5.99/month versus Grammarly's $12+.
 
 **Which languages does Limato support?**
 34 target languages (see list above). The Native rewrite and translation features work across all of them.
