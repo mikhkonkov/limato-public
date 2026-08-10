@@ -2,11 +2,11 @@
 
 *This repo hosts docs and support only — the extension's source code is closed. See [Feedback / Issues](#feedback--issues) below to report bugs or request features.*
 
-[Website](https://limato.app) · [Chrome Web Store](https://chromewebstore.google.com/detail/fkllcdmgccldkfoeagaldpeijoiimlfb) · [Privacy Policy](https://limato.app/privacy.html) · [Terms](https://limato.app/terms.html)
+[Website](https://limato.app) · [Chrome Web Store](https://chromewebstore.google.com/detail/fkllcdmgccldkfoeagaldpeijoiimlfb) · [Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/hdmckahemdnoedlaedffoejhcbfkaopl) · [Privacy Policy](https://limato.app/privacy.html) · [Terms](https://limato.app/terms.html)
 
 ## What is Limato
 
-Limato is a Chrome extension that rewrites, translates, and adjusts the tone of text directly in the browser. It's built for non-native speakers who write in a second language daily. Select any text on any site, press a hotkey, and get a native-sounding rewrite in place.
+Limato is a Chrome and Edge extension that rewrites, translates, and adjusts the tone of text directly in the browser. It's built for non-native speakers who write in a second language daily. Select any text on any site, press a hotkey, and get a native-sounding rewrite in place.
 
 ## Demo
 
@@ -79,6 +79,8 @@ Found a bug or have a feature request? Open an issue in this repo — it's the o
 
 - Website: https://limato.app
 - Chrome Web Store: https://chromewebstore.google.com/detail/fkllcdmgccldkfoeagaldpeijoiimlfb
+- Edge Add-ons: https://microsoftedge.microsoft.com/addons/detail/hdmckahemdnoedlaedffoejhcbfkaopl
+- Free course (Udemy): https://www.udemy.com/course/write-english-like-a-native-12-phrases-3-habits/
 - Privacy Policy: https://limato.app/privacy.html
 - Terms: https://limato.app/terms.html
 - Support: support@limato.app
