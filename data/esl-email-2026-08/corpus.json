@@ -1,14 +1,14 @@
 {
   "generated": "2026-08-09",
   "purpose": "Input corpus for the measurement behind /blog/esl-email-writing-data/.",
-  "note": "Limato does not store user text, so no draft here is a customer email. Item esl-01 is a real email written by the founder and already published at /blog/can-chatgpt-fix-esl-writing/. Every other item was constructed for this measurement: each plants constructions catalogued in Limato's own materials, and the 'plants' field is the ground truth the survival metric grades against.",
+  "note": "Limato does not store user text, so no draft here is a customer email. Item esl-01 was written by the founder for /blog/can-chatgpt-fix-esl-writing/ and reused here; it was mislabelled provenance 'real' until 2026-08-15 -- it is a demonstration draft, not an email he sent. Every item was constructed for this measurement: each plants constructions catalogued in Limato's own materials, and the 'plants' field is the ground truth the survival metric grades against.",
   "items": [
     {
       "id": "esl-01",
       "kind": "esl",
-      "provenance": "real",
+      "provenance": "constructed",
       "intent": "request",
-      "l1": "ru",
+      "l1": "slavic",
       "tones": ["native"],
       "plants": ["hope-finds-you-well", "i-am-writing-to", "in-order-to", "kindly", "at-your-disposal"],
       "text": "Dear Mr. Peterson, I hope this email finds you well. I am writing to you in order to inform you that we have unfortunately encountered some difficulties regarding the delivery of the second milestone, which was initially planned for the 20th of July. The reason of this delay is that our backend developer has fallen ill and therefore we were not able to finish the integration tests in due time. We would like to kindly ask you if it would be possible to postpone the deadline until the 27th of July. We apologize for the inconveniences that this situation may cause to you and we remain at your entire disposal for any further information you may need. Looking forward to your kind reply. Best regards, Mikhail"

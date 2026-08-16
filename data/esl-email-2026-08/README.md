@@ -23,7 +23,7 @@ The harness that made the 60 API calls is not published — `raw.jsonl` is its v
 
 ## What this data is and is not
 
-The corpus is **constructed, not sampled**. Limato does not store user text ([privacy policy](https://limato.app/privacy.html)), so there was no pool of real non-native email to sample from. One item (`esl-01`) is a real 126-word email; the other 59 were written for this measurement.
+The corpus is **constructed, not sampled**. Limato does not store user text ([privacy policy](https://limato.app/privacy.html)), so there was no pool of real non-native email to sample from. All 60 items were written for this measurement. One of them (`esl-01`) is a 126-word demonstration draft the founder wrote for [an earlier post](https://limato.app/blog/can-chatgpt-fix-esl-writing/) and reused here; it carried `provenance: "real"` until 2026-08-15, which was a mislabel — it is not an email he sent, and no item in this corpus is sampled from real mail.
 
 That means the data supports claims about *what the model does to a draft containing a given construction* — and nothing about how often real non-native writers use it, or how any of it varies by first language, region, or proficiency. The results are pinned to two models (`gpt-4o-mini` for `native`, `gpt-5-mini` for `humanize`) and one prompt version, both on 2026-08-09.
 

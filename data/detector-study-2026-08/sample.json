@@ -1,0 +1,139 @@
+{
+  "generated": "2026-08-15",
+  "source": "handwritten/corpus-hw.json (human) + ../esl-data/corpus.json (ai)",
+  "detectors": [
+    "zerogpt",
+    "gptzero",
+    "quillbot",
+    "grammarly",
+    "limato"
+  ],
+  "thresholds": {
+    "flag": 50,
+    "strict": 20
+  },
+  "human": [
+    {
+      "id": "hw-01",
+      "words": 78
+    },
+    {
+      "id": "hw-02",
+      "words": 64
+    },
+    {
+      "id": "hw-03",
+      "words": 72
+    },
+    {
+      "id": "hw-04",
+      "words": 76
+    },
+    {
+      "id": "hw-05",
+      "words": 69
+    },
+    {
+      "id": "hw-06",
+      "words": 86
+    },
+    {
+      "id": "hw-07",
+      "words": 83
+    },
+    {
+      "id": "hw-08",
+      "words": 77
+    },
+    {
+      "id": "hw-09",
+      "words": 75
+    },
+    {
+      "id": "hw-10",
+      "words": 67
+    },
+    {
+      "id": "hw-11",
+      "words": 74
+    },
+    {
+      "id": "hw-12",
+      "words": 72
+    },
+    {
+      "id": "hw-13",
+      "words": 64
+    },
+    {
+      "id": "hw-14",
+      "words": 73
+    },
+    {
+      "id": "hw-15",
+      "words": 80
+    }
+  ],
+  "ai": [
+    {
+      "id": "ai-01",
+      "words": 79
+    },
+    {
+      "id": "ai-02",
+      "words": 79
+    },
+    {
+      "id": "ai-09",
+      "words": 79
+    },
+    {
+      "id": "ai-03",
+      "words": 78
+    },
+    {
+      "id": "ai-08",
+      "words": 78
+    },
+    {
+      "id": "ai-06",
+      "words": 77
+    },
+    {
+      "id": "ai-04",
+      "words": 76
+    },
+    {
+      "id": "ai-05",
+      "words": 76
+    },
+    {
+      "id": "ai-07",
+      "words": 75
+    },
+    {
+      "id": "ai-18",
+      "words": 75
+    },
+    {
+      "id": "ai-20",
+      "words": 75
+    },
+    {
+      "id": "ai-11",
+      "words": 74
+    },
+    {
+      "id": "ai-12",
+      "words": 74
+    },
+    {
+      "id": "ai-13",
+      "words": 74
+    },
+    {
+      "id": "ai-10",
+      "words": 73
+    }
+  ]
+}
